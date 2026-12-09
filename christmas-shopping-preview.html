@@ -113,6 +113,7 @@ li.todo::before { content:"\2610"; color:var(--muted); }
 li.done::before { content:"\2611"; color:var(--green); }
 li.done { color:var(--muted); }
 </style>
+<meta name="build" content="1796782055">
 </head>
 <body>
 <header class="hero">
@@ -183,5 +184,22 @@ li.done { color:var(--muted); }
 </ul>
 </main>
 <footer>Merry Christmas.</footer>
+<script>
+(function(){
+  var m=document.querySelector('meta[name="build"]'); if(!m) return;
+  var cur=m.getAttribute('content');
+  function check(){
+    fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text();}).then(function(t){
+      var x=t.match(/<meta name="build" content="([^"]+)"/);
+      if(!x||x[1]===cur) return;
+      try{ if(sessionStorage.getItem('reloaded')===x[1]) return; sessionStorage.setItem('reloaded',x[1]); }catch(e){}
+      location.reload();
+    }).catch(function(){});
+  }
+  check();
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) check(); });
+  window.addEventListener('pageshow',function(e){ if(e.persisted) check(); });
+})();
+</script>
 </body>
 </html>

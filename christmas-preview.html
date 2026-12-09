@@ -92,6 +92,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .note { color: var(--muted); font-size: .92rem; margin-top: 10px; }
 footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 40px; }
 </style>
+<meta name="build" content="1796782055">
 </head>
 <body>
 <header class="hero">
@@ -182,6 +183,23 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   }
   tick();
   setInterval(tick, 1000);
+})();
+</script>
+<script>
+(function(){
+  var m=document.querySelector('meta[name="build"]'); if(!m) return;
+  var cur=m.getAttribute('content');
+  function check(){
+    fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text();}).then(function(t){
+      var x=t.match(/<meta name="build" content="([^"]+)"/);
+      if(!x||x[1]===cur) return;
+      try{ if(sessionStorage.getItem('reloaded')===x[1]) return; sessionStorage.setItem('reloaded',x[1]); }catch(e){}
+      location.reload();
+    }).catch(function(){});
+  }
+  check();
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) check(); });
+  window.addEventListener('pageshow',function(e){ if(e.persisted) check(); });
 })();
 </script>
 </body>
