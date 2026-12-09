@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christmas Eve 2026: shopping schedule</title>
+<style>
+:root {
+  --bg: #fbf7f0;
+  --card: #ffffff;
+  --ink: #2a2420;
+  --muted: #6e625a;
+  --green: #1f5a3d;
+  --red: #a62b2b;
+  --gold: #b88a2a;
+  --line: #e7dccb;
+  --hero-a: #1f5a3d;
+  --hero-b: #123a27;
+  --hero-ink: #fbf7f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181a;
+    --card: #1c2225;
+    --ink: #f1ebe0;
+    --muted: #b3a89a;
+    --green: #7fc79f;
+    --red: #e58a8a;
+    --gold: #e0b957;
+    --line: #2d3539;
+    --hero-a: #1d4a34;
+    --hero-b: #0f2a1d;
+    --hero-ink: #f6efe2;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.55 Georgia, "Iowan Old Style", "Times New Roman", serif;
+}
+h1, h2, h3, .label { font-family: Georgia, "Iowan Old Style", serif; }
+.hero {
+  background: linear-gradient(160deg, var(--hero-a), var(--hero-b));
+  color: var(--hero-ink);
+  text-align: center;
+  padding: 44px 20px 36px;
+  border-bottom: 4px solid var(--gold);
+}
+.hero .hello { margin: 18px auto 0; max-width: 30em; font-size: 1.02rem; }
+.hero .star { font-size: 28px; color: var(--gold); letter-spacing: 8px; }
+.hero h1 { margin: 6px 0 4px; font-size: 2rem; line-height: 1.15; font-weight: 700; }
+.hero p { margin: 0; opacity: .92; }
+.when { margin-top: 10px; font-size: 1.05rem; }
+#countdown {
+  display: inline-flex; gap: 10px; margin-top: 22px;
+}
+.unit {
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 12px;
+  padding: 10px 6px; min-width: 64px;
+}
+.unit b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.unit span { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+#cd-note { margin-top: 12px; font-size: .9rem; opacity: .9; }
+main { max-width: 720px; margin: 0 auto; padding: 8px 16px 48px; }
+section { margin-top: 28px; }
+h2 {
+  font-size: 1.35rem; margin: 0 0 12px; color: var(--green);
+  display: flex; align-items: center; gap: 10px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 14px; padding: 6px 16px;
+}
+.row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.label {
+  font-size: .78rem; text-transform: uppercase; letter-spacing: .09em;
+  color: var(--gold); font-weight: 700;
+}
+.who { font-weight: 700; color: var(--red); }
+.timeline .row { display: grid; grid-template-columns: 78px 1fr; gap: 12px; }
+.timeline time { font-weight: 700; color: var(--red); font-variant-numeric: tabular-nums; }
+.open { border-left: 4px solid var(--gold); padding-left: 12px; margin: 10px 0; }
+.btn { display:inline-block; background:var(--green); color:var(--bg); padding:12px 18px; border-radius:999px; text-decoration:none; font-weight:700; font-size:.95rem; }
+.note { color: var(--muted); font-size: .92rem; margin-top: 10px; }
+footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 40px; }
+
+.hero { padding: 32px 20px 26px; }
+.hero h1 { font-size: 1.7rem; }
+.back { display:inline-block; margin-top:14px; color:var(--hero-ink); border:1px solid rgba(255,255,255,.4); border-radius:999px; padding:6px 14px; text-decoration:none; font-size:.9rem; }
+main h2 { margin-top: 36px; }
+main p { margin: 0 0 12px; }
+.tw { overflow-x:auto; margin: 0 0 16px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+table { border-collapse: collapse; width:100%; font-size:.92rem; }
+th, td { text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line); }
+th { color:var(--gold); font-size:.74rem; text-transform:uppercase; letter-spacing:.08em; white-space:nowrap; }
+tr:last-child td { border-bottom:0; }
+td:first-child { font-weight:700; color:var(--red); }
+ul { padding-left: 0; list-style: none; margin: 0 0 16px; }
+li { padding: 6px 0 6px 28px; position: relative; border-bottom: 1px solid var(--line); font-size:.95rem; }
+li:last-child { border-bottom: 0; }
+li.todo::before, li.done::before { position:absolute; left:2px; top:5px; font-size:1.05rem; }
+li.todo::before { content:"\2610"; color:var(--muted); }
+li.done::before { content:"\2611"; color:var(--green); }
+li.done { color:var(--muted); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="star" aria-hidden="true">&#10022; &#10022; &#10022;</div>
+  <h1>Shopping schedule</h1>
+  <p class="when">Thursday 24 December 2026</p>
+  <a class="back" href="christmas-plan-preview.html">&larr; Back to the full plan</a>
+</header>
+<main>
+<p>Trips: Amazon this week, then Sun Dec 13 (shopping plus pickups from Regina and Tom if possible), Fri Dec 18 (evening), Sat Dec 19, Sun Dec 20. Mon Dec 21 and Tue Dec 22 evenings are the backup. Dec 23 (day off) is for collecting and cooking, with only the last fresh items left to buy. Goal: everything bought by Sun Dec 20.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>This week (order now)</td>
+<td>Amazon: cloth dinner napkins (12-pack), cocktail napkins (about 100), cocktail picks or toothpicks, foil. Order by Dec 14 at the latest so it arrives before the 18th. Also, if still needed: bar tools (jigger, strainer, ice bucket, tongs). Beef tenderloin from the market on Jones Baseline (name to confirm), pickup Dec 23. Two baguettes from Eric the Baker, pickup Dec 24 (call to confirm they do Dec 24 pickups).</td>
+</tr>
+<tr>
+<td>Sun Dec 13: Costco</td>
+<td>Sealed cheese and meat: Parmigiano, Manchego, Danish blue, prosciutto (2 x 300 g), salami. Puff pastry (freeze), dried cranberries, dried thyme, Dijon, crackers, olives. Sparkling wine and champagne, and any of the still wines Costco carries.</td>
+</tr>
+<tr>
+<td>Sun Dec 13: LCBO</td>
+<td>Gin. Whichever wines Costco did not have: Babich x2, Kim Crawford x1, Jadot Beaujolais x3, Batasiolo Barolo x1.</td>
+</tr>
+<tr>
+<td>Sun Dec 13: pickups (if possible)</td>
+<td>Collect from Regina: glasses, shaker, decanter, food processor, plastic wrap and pepper mill. Collect from Tom: silverware, and possibly cocktail glasses, wine glasses, a coffee maker and an air fryer. If Sunday doesn't work, this rolls to Fri Dec 18 evening.</td>
+</tr>
+<tr>
+<td>Fri Dec 18 (evening)</td>
+<td>Dairy and hardy items that keep a few days: goat cheese logs (2 x 300 g), double cream brie (600 g), butter, eggs, Greek yogurt if doing the sauce. Fallback: the Regina and Tom pickups if Sunday didn't work.</td>
+</tr>
+<tr>
+<td>Sat Dec 19</td>
+<td>Pears, Granny Smith and Honeycrisp apples, clementines, lemons (about 9), passion fruit (ripen on the counter), garlic, shallots, thyme and rosemary if the bunch is hardy.</td>
+</tr>
+<tr>
+<td>Sun Dec 20</td>
+<td>Anything missed from the 13th, 18th and 19th. Check the lists below against what is in the house.</td>
+</tr>
+<tr>
+<td>Backup: Mon Dec 21 or Tue Dec 22 evening</td>
+<td>Anything still missing. Fresh salmon and grapes can also be bought Dec 22 if the 23rd is too tight.</td>
+</tr>
+<tr>
+<td>Dec 23 (day off)</td>
+<td>Collect the beef. Buy the freshest items: salmon (about 800 g), cremini mushrooms (600 g), red grapes, extra ice. Then the Wellington prep from the timeline.</td>
+</tr>
+<tr>
+<td>Dec 24, morning</td>
+<td>Collect baguettes. Slice fruit last, just before building the board.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the salmon, mushrooms, grapes and ice are best bought on Dec 22 to 23. Everything else is fine bought earlier.</p>
+</main>
+<footer>Merry Christmas.</footer>
+</body>
+</html>
